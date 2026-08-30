@@ -1,3 +1,5 @@
+
+
 # ICIC
 
 ICIC reads _I see, I see_
@@ -23,6 +25,7 @@ ICIC is a comfortable ergonomic calculator with [QuickJS](https://bellard.org/qu
 | Ctrl+N      | New Window           |
 | Ctrl+Q      | Quit                 |
 | Ctrl+T      | Toggle Stay On Top   |
+| Ctrl+H      | Toggle History Window |
 | Alt+Shift+J | Use QuickJS          |
 | Alt+Shift+L | Use Lua              |
 
@@ -37,4 +40,4 @@ Yet having a graphical interface is still preferable for me, for several reasons
 * Sometimes I want a calculator to stay on top of other windows
 * Jupyter notebook is really really good, just too heavy
 
-So I made this. 
+So I made this.
